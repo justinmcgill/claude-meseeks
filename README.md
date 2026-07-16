@@ -166,3 +166,9 @@ The voice clips are from *Rick and Morty* (via the
 included here for personal, non-commercial fun. They are the property of their respective
 rights holders. Please consider those rights before redistributing this plugin publicly or
 swap in your own audio.
+
+## Use with Moxby
+
+Want to hack on `meeseeks` or rebuild the binaries without installing Go locally? You can open this repo in [Moxby](https://moxby.com) for a one-click clone with the toolchain and deps preconfigured — works alongside your normal Claude Code plugin install.
+
+[Open in Moxby →](https://moxby.com/open/github/thephw/claude-meseeks)
